@@ -1,0 +1,2 @@
+- [Sales Dashboard Import Paths](sales-dashboard-imports.md) — pages/ needs one `../`, components/layout|charts|tables/ need two `../../` to reach src/store or src/lib
+- [Dark Mode Reactivity](dark-mode-reactivity.md) — charts must use useDarkMode() hook (MutationObserver), not a one-time classList read at render
