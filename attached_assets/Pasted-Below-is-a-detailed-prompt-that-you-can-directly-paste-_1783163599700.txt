@@ -1,0 +1,892 @@
+Below is a detailed prompt that you can directly paste into Replit AI, Lovable, Bolt.new, v0, or any AI website builder. It describes a professional, fully interactive Sales Analytics Dashboard similar to your reference image, but more modern and feature-rich.
+
+---
+
+# Prompt: Build a Professional Interactive Sales Analytics Dashboard
+
+Create a modern, responsive, fully interactive Sales Analytics Dashboard for a company. The dashboard should have a premium business intelligence (BI) look similar to Power BI dashboards. Use a clean white background with blue gradient cards, smooth animations, rounded corners, shadows, hover effects, and professional typography.
+
+The dashboard should be completely interactive. Whenever the user selects a filter, every chart, KPI card, table, and graph should update instantly.
+
+---
+
+# Dashboard Layout
+
+The dashboard should contain:
+
+Top Navigation Bar
+
+Title:
+
+Sales Dashboard
+
+Include company logo on the left.
+
+Display current date and last updated time.
+
+Dark Blue professional header.
+
+---
+
+# Left Sidebar Filters
+
+Create collapsible filters.
+
+## Year Filter
+
+Checkboxes
+
+* 2022
+* 2023
+* 2024
+* 2025
+
+Selecting multiple years should compare data.
+
+Clicking one year should highlight it and update every chart.
+
+---
+
+## Month Filter
+
+Checkboxes
+
+January
+
+February
+
+March
+
+April
+
+May
+
+June
+
+July
+
+August
+
+September
+
+October
+
+November
+
+December
+
+Selecting a month should update all KPIs and graphs.
+
+---
+
+## Region Filter
+
+Dropdown
+
+North
+
+South
+
+East
+
+West
+
+Central
+
+International
+
+---
+
+## Country Filter
+
+Dropdown
+
+---
+
+## State Filter
+
+Dropdown
+
+---
+
+## City Filter
+
+Dropdown
+
+Dependent Dropdown:
+
+Country → State → City
+
+---
+
+## Sales Channel
+
+Dropdown
+
+Online
+
+Offline
+
+Retail
+
+Wholesale
+
+Distributor
+
+Marketplace
+
+---
+
+## Payment Mode
+
+Dropdown
+
+Cash
+
+Credit Card
+
+Debit Card
+
+UPI
+
+Net Banking
+
+Wallet
+
+---
+
+## Product Category
+
+Dropdown
+
+Furniture
+
+Office Supplies
+
+Technology
+
+Electronics
+
+Fashion
+
+Home Decor
+
+---
+
+## Product Name
+
+Searchable dropdown.
+
+---
+
+## Customer Segment
+
+Dropdown
+
+Consumer
+
+Corporate
+
+Small Business
+
+Enterprise
+
+Government
+
+---
+
+## Sales Representative
+
+Dropdown
+
+---
+
+## Order Priority
+
+Dropdown
+
+High
+
+Medium
+
+Low
+
+Critical
+
+---
+
+# KPI Cards
+
+Display animated KPI cards.
+
+Each card should have an icon, growth indicator, tooltip, and percentage comparison with previous period.
+
+Cards:
+
+Total Sales
+
+Total Orders
+
+Total Quantity Sold
+
+Total Profit
+
+Profit Margin %
+
+Average Order Value
+
+Average Discount
+
+Customer Count
+
+Returning Customers
+
+New Customers
+
+Highest Selling Product
+
+Lowest Selling Product
+
+Monthly Growth %
+
+Year-over-Year Growth %
+
+---
+
+Each KPI card should show
+
+Current Value
+
+Last Month Value
+
+Growth %
+
+Up/Down Arrow
+
+Mini Sparkline
+
+Hover Animation
+
+---
+
+# Sales Trend Section
+
+Interactive Line + Column Chart
+
+Sales vs Profit by Month
+
+Features
+
+Zoom
+
+Pan
+
+Hover Tooltip
+
+Legend Toggle
+
+Click on month filters every visual
+
+---
+
+# Daily Sales Trend
+
+Area Chart
+
+Show
+
+Daily Sales
+
+Daily Profit
+
+Average Sales Line
+
+Moving Average
+
+---
+
+# Sales by Category
+
+Horizontal Bar Chart
+
+Sort option
+
+Ascending
+
+Descending
+
+Top 5
+
+Top 10
+
+Top 20
+
+---
+
+# Sales by Product
+
+Horizontal Bar Chart
+
+Top selling products
+
+Least selling products
+
+Search product
+
+Hover animation
+
+---
+
+# Sales by Payment Mode
+
+Donut Chart
+
+Cash
+
+Card
+
+UPI
+
+Wallet
+
+Net Banking
+
+Clicking one slice filters entire dashboard.
+
+---
+
+# Sales by Sales Channel
+
+Pie Chart
+
+Online
+
+Offline
+
+Retail
+
+Wholesale
+
+Marketplace
+
+---
+
+# Sales by Region
+
+Interactive Map
+
+Display sales geographically.
+
+Clicking region filters everything.
+
+---
+
+# Sales by State
+
+Filled Map
+
+Color intensity based on revenue.
+
+---
+
+# Sales by Customer Segment
+
+Treemap
+
+Each rectangle represents a segment.
+
+Size = Revenue
+
+Color = Profit
+
+---
+
+# Sales by Brand
+
+Bubble Chart
+
+Bubble Size = Sales
+
+Bubble Color = Profit
+
+---
+
+# Top 10 Customers
+
+Table
+
+Customer Name
+
+Revenue
+
+Orders
+
+Profit
+
+Region
+
+Last Purchase
+
+---
+
+# Top 10 Products
+
+Table
+
+Product
+
+Sales
+
+Quantity
+
+Profit
+
+Growth %
+
+---
+
+# Recent Orders Table
+
+Columns
+
+Order ID
+
+Customer
+
+Date
+
+Product
+
+Category
+
+Quantity
+
+Discount
+
+Profit
+
+Payment
+
+Region
+
+Status
+
+Search
+
+Sort
+
+Pagination
+
+Export CSV
+
+---
+
+# Sales Forecast
+
+Line Chart
+
+Predict next 12 months using trend analysis.
+
+Display
+
+Forecast
+
+Confidence Interval
+
+Previous Sales
+
+---
+
+# Profit Analysis
+
+Waterfall Chart
+
+Revenue
+
+Discount
+
+Cost
+
+Shipping
+
+Profit
+
+---
+
+# Monthly Target Achievement
+
+Gauge Chart
+
+Sales Target
+
+Actual Sales
+
+Achievement %
+
+Color
+
+Green
+
+Yellow
+
+Red
+
+---
+
+# Revenue Breakdown
+
+Sunburst Chart
+
+Country
+
+↓
+
+State
+
+↓
+
+City
+
+↓
+
+Product Category
+
+↓
+
+Product
+
+---
+
+# Customer Analysis
+
+Cards
+
+New Customers
+
+Returning Customers
+
+Lost Customers
+
+Customer Lifetime Value
+
+Repeat Purchase Rate
+
+Average Purchase Frequency
+
+---
+
+# Filters Must Affect Everything
+
+Whenever user clicks
+
+Year
+
+Month
+
+Region
+
+Category
+
+Payment Mode
+
+Sales Type
+
+Product
+
+Customer
+
+Every KPI
+
+Every Chart
+
+Every Table
+
+Every Graph
+
+must instantly update.
+
+---
+
+# Cross Filtering
+
+Clicking a product bar
+
+↓
+
+updates
+
+Cards
+
+Tables
+
+Charts
+
+Map
+
+Pie Charts
+
+Treemap
+
+Everything
+
+Clicking payment mode
+
+↓
+
+updates every visual.
+
+Clicking category
+
+↓
+
+updates entire dashboard.
+
+---
+
+# Drill Down
+
+Allow drill-down.
+
+Year
+
+↓
+
+Quarter
+
+↓
+
+Month
+
+↓
+
+Week
+
+↓
+
+Day
+
+Similarly
+
+Category
+
+↓
+
+Subcategory
+
+↓
+
+Product
+
+---
+
+# Drill Through
+
+Clicking a customer opens
+
+Customer Detail Page
+
+Purchase History
+
+Profit
+
+Orders
+
+Timeline
+
+Products Purchased
+
+---
+
+# Tooltips
+
+Hovering over any graph should show
+
+Sales
+
+Profit
+
+Margin
+
+Growth %
+
+Previous Month
+
+Previous Year
+
+Quantity
+
+Discount
+
+---
+
+# Search
+
+Global search bar.
+
+Search
+
+Customer
+
+Product
+
+Order ID
+
+Region
+
+Sales Rep
+
+---
+
+# Buttons
+
+Reset Filters
+
+Clear Selection
+
+Export PDF
+
+Export Excel
+
+Download PNG
+
+Refresh Dashboard
+
+Dark Mode
+
+Light Mode
+
+Fullscreen
+
+Share Dashboard
+
+Print Dashboard
+
+---
+
+# Navigation Tabs
+
+Overview
+
+Sales
+
+Customers
+
+Products
+
+Profit
+
+Forecast
+
+Reports
+
+Settings
+
+---
+
+# Dashboard Theme
+
+Professional Blue
+
+White Cards
+
+Rounded Corners
+
+Soft Shadows
+
+Glassmorphism Effects
+
+Animated Hover
+
+Smooth Transitions
+
+Responsive Design
+
+Professional Icons
+
+Premium Business Dashboard Feel
+
+---
+
+# Extra Features
+
+Auto-refresh every 5 minutes
+
+Loading animation
+
+Skeleton loaders
+
+Interactive legends
+
+Animated counters
+
+Smooth transitions
+
+Responsive for desktop, tablet, and mobile
+
+---
+
+# Technologies
+
+Frontend:
+
+React.js
+
+TypeScript
+
+Tailwind CSS
+
+Chart.js or Apache ECharts
+
+Framer Motion
+
+React Icons
+
+Backend (optional):
+
+Node.js
+
+Express.js
+
+REST API
+
+Database:
+
+PostgreSQL or MySQL
+
+---
+
+# Sample Data
+
+Generate realistic sample data with:
+
+50,000+ sales records
+
+100 products
+
+10 categories
+
+25 sales representatives
+
+20 cities
+
+5 regions
+
+5 years of historical data
+
+Customer demographics
+
+Order history
+
+Payment modes
+
+Profit and loss data
+
+Sales targets
+
+Forecast data
+
+---
+
+# Overall Goal
+
+Create a premium, enterprise-grade interactive Sales Analytics Dashboard that looks similar to Microsoft Power BI or Tableau dashboards. Every filter, chart, table, KPI card, and visualization should be connected through cross-filtering so that selecting any value instantly updates the entire dashboard. Include smooth animations, professional UI/UX, responsive design, drill-down capabilities, export options, forecasting, maps, and business insights. The final result should feel like a real corporate executive dashboard suitable for portfolio projects, interviews, and business presentations.
